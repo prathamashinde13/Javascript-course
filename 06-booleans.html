@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Booleans</title>
+    </head>
+    <body>
+        <script>
+            true
+            false
+
+            console.log(3 < 5);
+
+            console.log(5 === '5.00');      //JS uses === and !== as comparison operator to avoid conversion of value into same type
+
+            if(false){
+                console.log('hello! if condition is true');
+            }
+            else{
+                console.log('else condition');
+            }
+
+            const age = 21;
+
+            if(age >= 18){
+                console.log('Congrats! you can drive.');
+            }
+            else if(age >= 16){
+                console.log('Almost there!')
+            }
+            else{
+                console.log('you can not drive');
+            }
+
+            console.log(true && false);             //AND Operator (&&) used to check if more than one condition is valid.
+            console.log(0.2 >= 0  && 0.2 < 1/3);
+
+            console.log(true || false);
+            console.log(0.5 >= 0 || 0.5 < 1/3);     //OR Operator (||) used to check if atleast one condition is valid.
+
+            console.log(!true);
+            console.log(! 0.5 > 0);                 //NOT Operator (!) used to provide opposite value than the result.
+
+            if(5){
+                console.log('truthy');      // when the condition in if(condition) statement is true it is truthy value else falsy.
+            }else{
+                console.log('falsy');
+            }
+
+            const cartQuantity = 9;
+
+            if(cartQuantity){
+                console.log('cart has products');
+            }
+            else{
+                console.log('cart is empty');
+            }
+
+            const result = 9 ? 'truthy' : 'falsy';      //Ternary Operator ?:   condition ? 'true' : 'false';
+            console.log(result);
+
+            const message = 9 - 7 && 'hello';           //Guard Operator &&     condition && 'true'
+            console.log(message);                       //if the condition is false it will stop and provide the answer as false.
+
+//Guard and Default Operators works on Short Circuit Evaluation
+
+            const currency = true || 'USD';                //Default Operator ||   condition || 'true'
+            console.log(currency);                      //if the condition is true it will stop and provide the answer as true.
+        </script>
+    </body>
+</html>
